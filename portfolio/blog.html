@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Insights & Thoughts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h2>Harsh Sharma</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link cta-btn">Contact Me</a></li>
+                </ul>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Blog Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Blog & Insights</h1>
+                    <p>Thoughts on design, development, and the creative process</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <img src="images/blog-featured.jpg" alt="Featured Blog Post - The Art of User-Centered Design" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <i class="fas fa-lightbulb" style="display: none;"></i>
+                </div>
+                <div class="featured-text">
+                    <span class="post-category">Featured</span>
+                    <h2>The Art of User-Centered Design</h2>
+                    <p class="post-excerpt">
+                        Exploring how understanding user needs and behaviors leads to more intuitive
+                        and successful digital products. Learn the key principles that drive great UX design.
+                    </p>
+                    <div class="post-meta">
+                        <span class="post-date"><i class="fas fa-calendar"></i> December 15, 2024</span>
+                        <span class="post-read-time"><i class="fas fa-clock"></i> 5 min read</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Read Article</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="blog-posts">
+        <div class="container">
+            <div class="posts-grid">
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="images/blog-code.jpg" alt="Building Responsive Web Applications" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-code" style="display: none;"></i>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Development</span>
+                        <h3>Building Responsive Web Applications</h3>
+                        <p class="post-excerpt">
+                            Best practices for creating web applications that work seamlessly
+                            across all devices and screen sizes.
+                        </p>
+                        <div class="post-meta">
+                            <span class="post-date">December 10, 2024</span>
+                            <span class="post-read-time">7 min read</span>
+                        </div>
+                        <a href="#" class="post-link">Read More</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="images/blog-design.jpg" alt="Color Psychology in Digital Design" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-palette" style="display: none;"></i>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Design</span>
+                        <h3>Color Psychology in Digital Design</h3>
+                        <p class="post-excerpt">
+                            How color choices impact user behavior and emotional responses
+                            in digital interfaces.
+                        </p>
+                        <div class="post-meta">
+                            <span class="post-date">December 5, 2024</span>
+                            <span class="post-read-time">4 min read</span>
+                        </div>
+                        <a href="#" class="post-link">Read More</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="images/blog-mobile.jpg" alt="Mobile-First Design Principles" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-mobile-alt" style="display: none;"></i>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Mobile</span>
+                        <h3>Mobile-First Design Principles</h3>
+                        <p class="post-excerpt">
+                            Why starting with mobile design leads to better user experiences
+                            across all platforms.
+                        </p>
+                        <div class="post-meta">
+                            <span class="post-date">November 28, 2024</span>
+                            <span class="post-read-time">6 min read</span>
+                        </div>
+                        <a href="#" class="post-link">Read More</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="images/blog-strategy.jpg" alt="Measuring Design Impact" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-chart-line" style="display: none;"></i>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Strategy</span>
+                        <h3>Measuring Design Impact</h3>
+                        <p class="post-excerpt">
+                            Key metrics and methods for evaluating the success and impact
+                            of design decisions.
+                        </p>
+                        <div class="post-meta">
+                            <span class="post-date">November 20, 2024</span>
+                            <span class="post-read-time">8 min read</span>
+                        </div>
+                        <a href="#" class="post-link">Read More</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="images/blog-collaboration.jpg" alt="Design Team Collaboration" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-users" style="display: none;"></i>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Collaboration</span>
+                        <h3>Design Team Collaboration</h3>
+                        <p class="post-excerpt">
+                            Effective strategies for working with cross-functional teams
+                            and stakeholders.
+                        </p>
+                        <div class="post-meta">
+                            <span class="post-date">November 15, 2024</span>
+                            <span class="post-read-time">5 min read</span>
+                        </div>
+                        <a href="#" class="post-link">Read More</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="images/blog-innovation.jpg" alt="Future of UX Design" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-lightbulb" style="display: none;"></i>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Innovation</span>
+                        <h3>Future of UX Design</h3>
+                        <p class="post-excerpt">
+                            Emerging trends and technologies shaping the future of
+                            user experience design.
+                        </p>
+                        <div class="post-meta">
+                            <span class="post-date">November 10, 2024</span>
+                            <span class="post-read-time">9 min read</span>
+                        </div>
+                        <a href="#" class="post-link">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Get the latest insights on design and development delivered to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Harsh Sharma</h3>
+                    <p>Creating exceptional digital experiences</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Harsh Sharma. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
